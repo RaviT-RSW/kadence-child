@@ -1,2 +1,4 @@
 config.bat
 node_modules
+
+# security: known crypto-miner loader artifacts - never commit these
